@@ -1,5 +1,4 @@
-# PlebBot
-
+# Discord Community Bot
 This was my first Python project.
 
 I built it as a Discord bot for a gaming community, and I used it to learn Python by working on a real project with real users. Looking back, the code is not perfect, but that is exactly why I still like this project. It shows where I started and how I learned by building features, fixing problems, and improving things step by step.
