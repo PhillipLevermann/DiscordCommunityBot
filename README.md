@@ -1,27 +1,43 @@
 # Discord Community Bot
-This was my first Python project.
 
-I built it as a Discord bot for a gaming community, and I used it to learn Python by working on a real project with real users. Looking back, the code is not perfect, but that is exactly why I still like this project. It shows where I started and how I learned by building features, fixing problems, and improving things step by step.
+A Discord bot developed as my first Python project, built for a gaming community.
 
-## What It Does
+## Overview
+This project was created to learn Python through hands-on development in a real-world environment.
 
-The bot was made to help manage parts of a community Discord server.
+Instead of following tutorials, I worked on a live application with active users, which required me to solve practical problems and continuously improve the code.
 
-It includes features like:
+---
 
-- calendar and event organization
-- role and poll commands
-- admin and settings commands
-- community utility commands
+## Features
+- Event and calendar organization  
+- Role management and poll commands  
+- Admin and configuration commands  
+- General community utility functions
+- Integration with Google Sheets for data storage and management
 
-## Why It Matters To Me
+---
 
-This project was an important step for me because it was the project where I really learned Python in practice.
+## Tech & Concepts
+- Python  
+- Asynchronous programming (async/await)  
+- Working with APIs and user input  
+- Configuration and command handling
+- Working with APIs (Discord API, Google Sheets API)
 
-Instead of only following tutorials, I had to work with real files, async code, configuration, user input, and external services. It taught me how to read my own code, debug problems, and keep improving something over time.
+---
 
-## Portfolio Note
+## What I Learned
+- Writing and structuring Python code in a real project  
+- Debugging and improving existing functionality  
+- Handling user interactions and errors  
+- Iterating on features based on real usage  
 
-This repository is shared as an old learning project.
+---
 
-Some files, IDs, links, tokens, and credentials were removed or redacted before publishing it here.
+## Notes
+This project represents an early stage of my development.
+
+The code is not fully optimized, but it reflects my learning process and how I approached real problems step by step.
+
+Sensitive data such as tokens, IDs, and credentials have been removed before publishing.
